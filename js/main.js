@@ -1,5 +1,5 @@
 // Variables
-let pieces = document.querySelectorAll(".piece");
+let pieces = document.querySelectorAll("#pieces-container img");
 
 let stack_order = [
     "large-triangle-1",
